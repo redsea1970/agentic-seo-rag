@@ -1,0 +1,181 @@
+
+GOOGLE | Как устроен процесс поиска Google?
+  BM25    rank=5
+  VECTOR  rank=1
+  HYBRID  rank=2
+
+GOOGLE | Когда можно ожидать эффект от SEO-продвижения?
+  BM25    rank=10
+  VECTOR  rank=5
+  HYBRID  rank=5
+
+GOOGLE | Каким способом узнать, добавлена ли страница в индекс Google?
+  BM25    rank=7
+  VECTOR  rank=17
+  HYBRID  rank=8
+
+GOOGLE | По каким причинам страницы сайта отсутствуют в выдаче?
+  BM25    rank=12
+  VECTOR  rank=1
+  HYBRID  rank=3
+
+GOOGLE | Какие задачи выполняет поисковый робот Google?
+  BM25    rank=1
+  VECTOR  rank=5
+  HYBRID  rank=1
+
+GOOGLE | От чего зависит частота и возможность обхода сайта Googlebot?
+  BM25    rank=3
+  VECTOR  rank=24
+  HYBRID  rank=7
+
+GOOGLE | Как поисковик обрабатывает страницы с JavaScript?
+  BM25    rank=1
+  VECTOR  rank=4
+  HYBRID  rank=2
+
+GOOGLE | Как серверные HTTP-коды отражаются на SEO?
+  BM25    rank=6
+  VECTOR  rank=4
+  HYBRID  rank=4
+
+GOOGLE | Какие этапы проходит документ после сканирования?
+  BM25    rank=NOT FOUND
+  VECTOR  rank=40
+  HYBRID  rank=44
+
+GOOGLE | Какие форматы документов способен индексировать Google?
+  BM25    rank=2
+  VECTOR  rank=16
+  HYBRID  rank=4
+
+GOOGLE | Из-за чего Google может не включить страницу в индекс?
+  BM25    rank=4
+  VECTOR  rank=18
+  HYBRID  rank=5
+
+GOOGLE | Что представляет собой canonical URL?
+  BM25    rank=29
+  VECTOR  rank=25
+  HYBRID  rank=23
+
+GOOGLE | Как сообщить Google, какой URL считать основным?
+  BM25    rank=12
+  VECTOR  rank=53
+  HYBRID  rank=32
+
+YANDEX | Какие стадии включает поиск Яндекса?
+  BM25    rank=3
+  VECTOR  rank=3
+  HYBRID  rank=1
+
+YANDEX | Сколько обычно занимает появление сайта в поисковой выдаче?
+  BM25    rank=2
+  VECTOR  rank=2
+  HYBRID  rank=1
+
+YANDEX | Какие страницы Яндекс исключает из результатов поиска?
+  BM25    rank=3
+  VECTOR  rank=13
+  HYBRID  rank=5
+
+YANDEX | Как узнать, присутствует ли сайт в поиске Яндекса?
+  BM25    rank=2
+  VECTOR  rank=15
+  HYBRID  rank=4
+
+YANDEX | Какие поисковые боты есть у Яндекса?
+  BM25    rank=1
+  VECTOR  rank=14
+  HYBRID  rank=3
+
+YANDEX | Для чего нужен файл robots.txt?
+  BM25    rank=1
+  VECTOR  rank=1
+  HYBRID  rank=1
+
+YANDEX | Какие команды можно задавать роботам Яндекса через robots.txt?
+  BM25    rank=9
+  VECTOR  rank=9
+  HYBRID  rank=9
+
+YANDEX | Как применять шаблоны * и $ в robots.txt?
+  BM25    rank=6
+  VECTOR  rank=3
+  HYBRID  rank=4
+
+YANDEX | Как исключить параметры URL с помощью Clean-param?
+  BM25    rank=1
+  VECTOR  rank=1
+  HYBRID  rank=1
+
+YANDEX | Как закрыть весь сайт от обхода роботом Яндекса?
+  BM25    rank=38
+  VECTOR  rank=43
+  HYBRID  rank=40
+
+YANDEX | Каким инструментом проверить правила robots.txt?
+  BM25    rank=1
+  VECTOR  rank=2
+  HYBRID  rank=1
+
+YANDEX | Для чего предназначен Sitemap?
+  BM25    rank=7
+  VECTOR  rank=3
+  HYBRID  rank=5
+
+YANDEX | В каких случаях сайту требуется Sitemap?
+  BM25    rank=2
+  VECTOR  rank=1
+  HYBRID  rank=1
+
+YANDEX | Как отправить карту сайта в Яндекс?
+  BM25    rank=36
+  VECTOR  rank=70
+  HYBRID  rank=54
+
+YANDEX | Какие форматы файлов Яндекс может индексировать?
+  BM25    rank=2
+  VECTOR  rank=16
+  HYBRID  rank=2
+
+YANDEX | Что помогает роботу быстрее обнаружить новые страницы?
+  BM25    rank=4
+  VECTOR  rank=54
+  HYBRID  rank=21
+
+YANDEX | Почему новые URL долго не появляются в поиске Яндекса?
+  BM25    rank=1
+  VECTOR  rank=11
+  HYBRID  rank=2
+
+YANDEX | Что в SEO называют страницами-дублями?
+  BM25    rank=11
+  VECTOR  rank=1
+  HYBRID  rank=3
+
+YANDEX | Какие отрицательные последствия вызывают дубли страниц?
+  BM25    rank=1
+  VECTOR  rank=1
+  HYBRID  rank=1
+
+YANDEX | Какими способами обнаружить дубли URL?
+  BM25    rank=5
+  VECTOR  rank=35
+  HYBRID  rank=18
+
+YANDEX | Как убрать дубли страниц из поисковой выдачи?
+  BM25    rank=1
+  VECTOR  rank=5
+  HYBRID  rank=3
+
+YANDEX | Как указать Яндексу предпочтительный адрес страницы через canonical?
+  BM25    rank=1
+  VECTOR  rank=1
+  HYBRID  rank=1
+
+=================================================================
+BASELINE RETRIEVAL METRICS
+BM25    | Hit@1=10/35 (28.6%) | Hit@3=18/35 (51.4%) | MRR=0.4450
+VECTOR  | Hit@1=8/35 (22.9%) | Hit@3=13/35 (37.1%) | MRR=0.3419
+HYBRID  | Hit@1=9/35 (25.7%) | Hit@3=17/35 (48.6%) | MRR=0.4216
